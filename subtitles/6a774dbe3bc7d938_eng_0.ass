@@ -1,0 +1,414 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:20.94,0:00:23.36,Default,,0,0,0,,I'm not saying\NThe Bad Guys isn't a good name.
+Dialogue: 0,0:00:23.45,0:00:25.66,Default,,0,0,0,,It's just, you know, a little on the nose.
+Dialogue: 0,0:00:25.74,0:00:26.87,Default,,0,0,0,,That's why it works.
+Dialogue: 0,0:00:26.95,0:00:29.58,Default,,0,0,0,,We {\i1}are {\i0}bad guys,\Nso folks know what they're getting.
+Dialogue: 0,0:00:29.66,0:00:33.79,Default,,0,0,0,,Sure. Still, it… it could be cooler,\Nlike The Night Owls.
+Dialogue: 0,0:00:33.87,0:00:35.00,Default,,0,0,0,,Not you too!
+Dialogue: 0,0:00:35.08,0:00:37.71,Default,,0,0,0,,All anybody wants to talk about\Nis The Night Owls.
+Dialogue: 0,0:00:37.79,0:00:38.92,Default,,0,0,0,,It's a catchy name.
+Dialogue: 0,0:00:39.00,0:00:42.92,Default,,0,0,0,,The Bad Guys is plenty catchy.\NWe just need to get it out there more.
+Dialogue: 0,0:00:43.55,0:00:45.89,Default,,0,0,0,,Speaking of, everybody in position?
+Dialogue: 0,0:00:51.89,0:00:54.06,Default,,0,0,0,,Ready and waiting for the signal.
+Dialogue: 0,0:00:54.14,0:00:55.56,Default,,0,0,0,,Wait. Is this the signal?
+Dialogue: 0,0:00:55.64,0:00:58.27,Default,,0,0,0,,No! Stick to the plan.\NAnd don't get nervous.
+Dialogue: 0,0:00:58.35,0:01:00.98,Default,,0,0,0,,You know what happens when you do.
+Dialogue: 0,0:01:01.07,0:01:03.57,Default,,0,0,0,,Nothing! I don't know\Nwhat you're talking about.
+Dialogue: 0,0:01:09.37,0:01:11.54,Default,,0,0,0,,Webs? Webs, you copy?
+Dialogue: 0,0:01:11.62,0:01:14.08,Default,,0,0,0,,Yeah, yeah. I'm with Snake on the name.
+Dialogue: 0,0:01:14.16,0:01:16.70,Default,,0,0,0,,That's not… I-I wasn't asking.\NAre you in position?
+Dialogue: 0,0:01:16.79,0:01:19.50,Default,,0,0,0,,Duh! I'm the most in position\Nanyone's ever been.
+Dialogue: 0,0:01:19.58,0:01:23.54,Default,,0,0,0,,All right. That just leaves Shark.\NShark, is the lobster in the trap?
+Dialogue: 0,0:01:24.05,0:01:26.14,Default,,0,0,0,,Shark, have you subdued the guard?
+Dialogue: 0,0:01:26.63,0:01:30.18,Default,,0,0,0,,We're not so different, you and I.\NJust two regular joes.
+Dialogue: 0,0:01:30.26,0:01:33.89,Default,,0,0,0,,One of us definitely isn't an imposter.\NOoh! Want to hear my backstory?
+Dialogue: 0,0:01:33.97,0:01:35.72,Default,,0,0,0,,Was that the sound of improvising?
+Dialogue: 0,0:01:35.81,0:01:37.90,Default,,0,0,0,,We've been over this, Shark. Shark.
+Dialogue: 0,0:01:37.98,0:01:39.98,Default,,0,0,0,,Oh, I'm on it, Wolfie.
+Dialogue: 0,0:01:43.53,0:01:45.66,Default,,0,0,0,,{\i1}Spider!{\i0}
+Dialogue: 0,0:01:46.99,0:01:49.54,Default,,0,0,0,,You know I'm down to steal anything.\NReally, anything.
+Dialogue: 0,0:01:49.61,0:01:51.86,Default,,0,0,0,,But what's so special about some old game?
+Dialogue: 0,0:01:51.95,0:01:54.70,Default,,0,0,0,,Only a few\N{\i1}Space Fruit Battle 2000s {\i0}were made
+Dialogue: 0,0:01:54.79,0:01:57.42,Default,,0,0,0,,before the game was scrapped\Nbecause it was too addictive.
+Dialogue: 0,0:01:57.50,0:02:01.25,Default,,0,0,0,,Kids stopped sleeping,\Npanic in the streets, societal breakdown.
+Dialogue: 0,0:02:01.33,0:02:04.08,Default,,0,0,0,,And this just happens to be\Nthe last working one.
+Dialogue: 0,0:02:04.17,0:02:06.76,Default,,0,0,0,,Stealing it\Nis really gonna get our name out there.
+Dialogue: 0,0:02:10.55,0:02:11.93,Default,,0,0,0,,Signal's late.
+Dialogue: 0,0:02:12.55,0:02:13.80,Default,,0,0,0,,Which is probably fine.
+Dialogue: 0,0:02:14.39,0:02:15.60,Default,,0,0,0,,Unless it isn't.
+Dialogue: 0,0:02:15.68,0:02:18.47,Default,,0,0,0,,Wolf, is the lobster in the trap? Wolf?
+Dialogue: 0,0:02:18.56,0:02:22.69,Default,,0,0,0,,Can anybody tell me\Nif the lobster is indeed inside the trap?
+Dialogue: 0,0:02:30.57,0:02:32.49,Default,,0,0,0,,I just want to say sorry again
+Dialogue: 0,0:02:32.57,0:02:35.61,Default,,0,0,0,,for not realizing it was you before,\Nand not a regular spider.
+Dialogue: 0,0:02:35.70,0:02:37.16,Default,,0,0,0,,That's still insulting.
+Dialogue: 0,0:02:37.75,0:02:41.05,Default,,0,0,0,,I'm, uh, just getting used to\Nhaving a spider as a teammate…
+Dialogue: 0,0:02:41.12,0:02:43.25,Default,,0,0,0,,is an option for an excuse.
+Dialogue: 0,0:02:45.63,0:02:46.63,Default,,0,0,0,,Oh, hey there.
+Dialogue: 0,0:02:46.71,0:02:48.46,Default,,0,0,0,,I bet you're asking yourself,
+Dialogue: 0,0:02:48.55,0:02:50.80,Default,,0,0,0,,"Who is this team of\Ndaring super criminals?"
+Dialogue: 0,0:02:51.30,0:02:52.97,Default,,0,0,0,,We're The Bad Guys.
+Dialogue: 0,0:02:53.05,0:02:54.14,Default,,0,0,0,,And you can see why.
+Dialogue: 0,0:02:54.22,0:02:57.06,Default,,0,0,0,,Take Mr. Snake.\NThere's nothing he can't steal.
+Dialogue: 0,0:02:58.47,0:02:59.60,Default,,0,0,0,,Or won't.
+Dialogue: 0,0:02:59.68,0:03:02.10,Default,,0,0,0,,Then there's Ms. Tarantula.\NWe call her Webs.
+Dialogue: 0,0:03:02.19,0:03:06.11,Default,,0,0,0,,She's our technological,\Ngeniusological, arach…
+Dialogue: 0,0:03:06.19,0:03:08.53,Default,,0,0,0,,Uh, she can hack stuff good.
+Dialogue: 0,0:03:08.61,0:03:11.24,Default,,0,0,0,,Mr. Shark's our master of disguise.
+Dialogue: 0,0:03:12.07,0:03:14.49,Default,,0,0,0,,And then there's Mr. Piranha. He's--
+Dialogue: 0,0:03:17.24,0:03:19.16,Default,,0,0,0,,The heat's on us! We gotta go!
+Dialogue: 0,0:03:20.62,0:03:24.17,Default,,0,0,0,,Piranha, uh, he brings the unexpected.
+Dialogue: 0,0:03:24.25,0:03:27.42,Default,,0,0,0,,So, who's the mastermind\Nbehind this super team?
+Dialogue: 0,0:03:27.50,0:03:29.71,Default,,0,0,0,,That'd be me, Mr. Wolf.
+Dialogue: 0,0:03:29.80,0:03:31.76,Default,,0,0,0,,As in Big Bad.
+Dialogue: 0,0:03:32.34,0:03:33.67,Default,,0,0,0,,Who are you talking to?
+Dialogue: 0,0:03:33.76,0:03:35.14,Default,,0,0,0,,To get our name out there,
+Dialogue: 0,0:03:35.22,0:03:37.10,Default,,0,0,0,,I thought I'd introduce us properly.
+Dialogue: 0,0:03:37.18,0:03:38.51,Default,,0,0,0,,We're The Bad Guys.
+Dialogue: 0,0:03:38.60,0:03:41.02,Default,,0,0,0,,- You'll want to remember that.\N- Uh, yeah.
+Dialogue: 0,0:03:41.10,0:03:42.94,Default,,0,0,0,,The security cameras aren't recording.
+Dialogue: 0,0:03:43.02,0:03:46.19,Default,,0,0,0,,I turned them off…\Nthis being a heist and all.
+Dialogue: 0,0:03:47.69,0:03:49.44,Default,,0,0,0,,And here comes the best part.
+Dialogue: 0,0:03:51.44,0:03:53.07,Default,,0,0,0,,The getaway.
+Dialogue: 0,0:04:05.58,0:04:07.92,Default,,0,0,0,,I always knew\Nthis job was a one-way ticket.
+Dialogue: 0,0:04:08.00,0:04:10.84,Default,,0,0,0,,Maybe a brush with the fuzz\Nis just what we need.
+Dialogue: 0,0:04:10.92,0:04:15.47,Default,,0,0,0,,"Notorious crooks, The Bad Guys,\Nnarrowly escape police." I like that.
+Dialogue: 0,0:04:17.51,0:04:20.55,Default,,0,0,0,,That's right, it's us, The Bad Guys.
+Dialogue: 0,0:04:20.64,0:04:23.60,Default,,0,0,0,,We just stole some big-time loot.\NHow about a little high-speed…
+Dialogue: 0,0:04:24.64,0:04:26.06,Default,,0,0,0,,Huh. Huh.
+Dialogue: 0,0:04:28.86,0:04:31.32,Default,,0,0,0,,Are they… Were they {\i1}not {\i0}after us?
+Dialogue: 0,0:04:33.57,0:04:35.45,Default,,0,0,0,,Guess they had bigger fish to fry.
+Dialogue: 0,0:04:35.53,0:04:37.99,Default,,0,0,0,,But… But we're The Bad Guys.
+Dialogue: 0,0:05:13.23,0:05:15.82,Default,,0,0,0,,{\an8}{\i1}The Night Owls have struck again.{\i0}
+Dialogue: 0,0:05:15.90,0:05:18.90,Default,,0,0,0,,{\an8}{\i1}Last night, they hit every jewelry store{\i0}\N{\i1}on Gemstone Row{\i0}
+Dialogue: 0,0:05:18.99,0:05:20.70,Default,,0,0,0,,{\an8}{\i1}and narrowly avoided capture{\i0}
+Dialogue: 0,0:05:20.78,0:05:22.41,Default,,0,0,0,,{\an8}{\i1}after an epic police chase.{\i0}
+Dialogue: 0,0:05:22.49,0:05:24.78,Default,,0,0,0,,{\an8}Oh. We should have done that.
+Dialogue: 0,0:05:24.87,0:05:27.33,Default,,0,0,0,,{\an8}Yeah. Why did we steal a lousy game again?
+Dialogue: 0,0:05:27.42,0:05:29.21,Default,,0,0,0,,{\an8}So, we're not the lead story.
+Dialogue: 0,0:05:29.29,0:05:32.21,Default,,0,0,0,,{\an8}I bet our heist will be up next.\NRight, Piranha?
+Dialogue: 0,0:05:32.30,0:05:37.51,Default,,0,0,0,,This magical machine is the greatest thing\Nthat's ever been stolen, so definitely.
+Dialogue: 0,0:05:37.59,0:05:39.68,Default,,0,0,0,,Game over? I hate this game!
+Dialogue: 0,0:05:39.76,0:05:42.43,Default,,0,0,0,,{\an8}Ooh! Bonus round! This game rules!
+Dialogue: 0,0:05:42.51,0:05:43.89,Default,,0,0,0,,{\an8}{\i1}With this latest daring heist,{\i0}
+Dialogue: 0,0:05:43.97,0:05:46.64,Default,,0,0,0,,{\an8}{\i1}The Night Owls have surpassed{\i0}\N{\i1}The Slippery Eels{\i0}
+Dialogue: 0,0:05:46.73,0:05:48.44,Default,,0,0,0,,{\an8}{\i1}to claim the second spot{\i0}
+Dialogue: 0,0:05:48.52,0:05:51.36,Default,,0,0,0,,{\an8}{\i1}on {\i0}6 News Nightly's\N{\i1}Worst of the Worst List,{\i0}
+Dialogue: 0,0:05:51.44,0:05:54.74,Default,,0,0,0,,{\an8}{\i1}which is a list we keep even though{\i0}\N{\i1}it creates a sense of competitiveness{\i0}
+Dialogue: 0,0:05:54.82,0:05:56.70,Default,,0,0,0,,{\an8}{\i1}that probably worsens crime in the city.{\i0}
+Dialogue: 0,0:05:56.78,0:05:58.41,Default,,0,0,0,,{\an8}{\i1}But who am I to question tradition?{\i0}
+Dialogue: 0,0:05:58.99,0:06:00.53,Default,,0,0,0,,{\an8}We didn't even make the list?
+Dialogue: 0,0:06:00.62,0:06:04.29,Default,,0,0,0,,{\an8}Which just means it'll taste\Nall the sweeter when we finally do.
+Dialogue: 0,0:06:04.37,0:06:08.92,Default,,0,0,0,,{\an8}Oh, c… The Inside Cats beat us out?\NOh, that chafes my scales.
+Dialogue: 0,0:06:09.00,0:06:12.38,Default,,0,0,0,,They hunt down every small rodent\Nthey can find and don't even eat them.
+Dialogue: 0,0:06:12.46,0:06:14.00,Default,,0,0,0,,I hate food waste.
+Dialogue: 0,0:06:14.09,0:06:16.80,Default,,0,0,0,,{\an8}{\i1}The Night Owls may have a chance{\i0}\N{\i1}to nab the top spot{\i0}
+Dialogue: 0,0:06:16.88,0:06:19.63,Default,,0,0,0,,{\an8}{\i1}when the famous painting {\i0}Sad Boy\N{\i1}goes on display{\i0}
+Dialogue: 0,0:06:19.72,0:06:23.85,Default,,0,0,0,,{\an8}{\i1}for the first time since{\i0}\N{\i1}The Crimson Paw stole it ten years ago.{\i0}
+Dialogue: 0,0:06:23.93,0:06:26.85,Default,,0,0,0,,{\an8}{\i1}Not that I'm suggesting anyone steal it.{\i0}\N{\i1}Don't do that.{\i0}
+Dialogue: 0,0:06:26.93,0:06:29.18,Default,,0,0,0,,Are they even gonna talk about\Nour arcade heist?
+Dialogue: 0,0:06:29.27,0:06:31.86,Default,,0,0,0,,I told everybody I was gonna be on TV.
+Dialogue: 0,0:06:31.94,0:06:33.48,Default,,0,0,0,,Man, I need snacks.
+Dialogue: 0,0:06:34.23,0:06:37.73,Default,,0,0,0,,- I guess that just leaves us.\N- I'm not hungry. Thanks though.
+Dialogue: 0,0:06:37.82,0:06:39.61,Default,,0,0,0,,Yeah, I-I have to go do something.
+Dialogue: 0,0:06:39.70,0:06:43.00,Default,,0,0,0,,It's not looking for another gig\Nbecause this one isn't working out.
+Dialogue: 0,0:06:43.07,0:06:46.74,Default,,0,0,0,,What? Uh, I-I mean, not that.
+Dialogue: 0,0:06:58.84,0:07:00.01,Default,,0,0,0,,I don't want to talk.
+Dialogue: 0,0:07:01.22,0:07:06.02,Default,,0,0,0,,That is too bad, uh, because that…\Nthat's definitely why I'm up here.
+Dialogue: 0,0:07:06.10,0:07:09.19,Default,,0,0,0,,But if you don't want to talk,\NI gotta get out of here. Talk later.
+Dialogue: 0,0:07:09.27,0:07:12.98,Default,,0,0,0,,We worked so hard on the arcade heist\Nand nobody even noticed.
+Dialogue: 0,0:07:13.06,0:07:13.94,Default,,0,0,0,,It's just…
+Dialogue: 0,0:07:14.02,0:07:15.36,Default,,0,0,0,,I really believed,
+Dialogue: 0,0:07:15.44,0:07:18.03,Default,,0,0,0,,with all our unique talents,\Nour crooked instincts,
+Dialogue: 0,0:07:18.11,0:07:20.49,Default,,0,0,0,,our collective love of the steal,
+Dialogue: 0,0:07:20.57,0:07:24.20,Default,,0,0,0,,we could become the best\Ncrime-pulling team that ever existed.
+Dialogue: 0,0:07:24.28,0:07:26.41,Default,,0,0,0,,But, and maybe I'm being paranoid,
+Dialogue: 0,0:07:26.49,0:07:29.79,Default,,0,0,0,,I feel like everyone just wants to go off\Nand do their own thing.
+Dialogue: 0,0:07:29.87,0:07:31.50,Default,,0,0,0,,I blame the name.
+Dialogue: 0,0:07:31.58,0:07:34.17,Default,,0,0,0,,Anyway, you're right.\NWe should all go our separate ways.
+Dialogue: 0,0:07:34.25,0:07:36.34,Default,,0,0,0,,Huh? Wait a second.\NThat's not what I said.
+Dialogue: 0,0:07:36.42,0:07:38.71,Default,,0,0,0,,Snake, y-you're my best bud.
+Dialogue: 0,0:07:38.80,0:07:40.80,Default,,0,0,0,,That hurts coming from you.\NWe can't give up.
+Dialogue: 0,0:07:40.88,0:07:44.68,Default,,0,0,0,,We're all better as a team,\Nand I need you for this to work.
+Dialogue: 0,0:07:46.80,0:07:50.01,Default,,0,0,0,,- Were you sneaking out to do a job alone?\N- Who, me?
+Dialogue: 0,0:07:50.10,0:07:52.94,Default,,0,0,0,,No. My face was just cold.
+Dialogue: 0,0:07:54.77,0:07:56.02,Default,,0,0,0,,Of course I was.
+Dialogue: 0,0:07:59.15,0:08:00.99,Default,,0,0,0,,Look, you're a wolf.
+Dialogue: 0,0:08:01.07,0:08:04.20,Default,,0,0,0,,You're meant to be in a pack,\Nsniffing each other's butts.
+Dialogue: 0,0:08:04.28,0:08:07.62,Default,,0,0,0,,There's not even a word\Nfor a wolf that goes solo.
+Dialogue: 0,0:08:07.70,0:08:10.87,Default,,0,0,0,,But me? I'm a lone snake.
+Dialogue: 0,0:08:12.58,0:08:13.62,Default,,0,0,0,,I get it.
+Dialogue: 0,0:08:13.71,0:08:16.34,Default,,0,0,0,,I guess The Bad Guys {\i1}was {\i0}a silly idea.
+Dialogue: 0,0:08:17.25,0:08:20.00,Default,,0,0,0,,You're a dreamer, Wolf.\NThat's why I love you.
+Dialogue: 0,0:08:22.51,0:08:24.72,Default,,0,0,0,,Well, see you in the funny papers.
+Dialogue: 0,0:08:33.52,0:08:35.06,Default,,0,0,0,,{\i1}Sad Boy.{\i0}
+Dialogue: 0,0:08:36.10,0:08:38.65,Default,,0,0,0,,Stealing that\Nwould sure make a name for somebody.
+Dialogue: 0,0:08:38.73,0:08:42.07,Default,,0,0,0,,Of course,\Nyou'd need a team to pull it off.
+Dialogue: 0,0:08:42.78,0:08:44.16,Default,,0,0,0,,The Bad Guys?
+Dialogue: 0,0:08:44.74,0:08:46.83,Default,,0,0,0,,The Bad Guys steal that? Ha!
+Dialogue: 0,0:08:46.91,0:08:49.37,Default,,0,0,0,,I'm gonna do another "ha"\Nfor emphasis. Ha!
+Dialogue: 0,0:08:49.45,0:08:53.25,Default,,0,0,0,,But if we did, not only would we\Njump right over The Night Owls
+Dialogue: 0,0:08:53.33,0:08:57.08,Default,,0,0,0,,on the Worst of the Worst List,\Nwe'd knock The Inside Cats right off.
+Dialogue: 0,0:08:59.25,0:09:02.17,Default,,0,0,0,,Fine. I'll stay for one more job.
+Dialogue: 0,0:09:02.26,0:09:04.18,Default,,0,0,0,,But if this doesn't work, I'm out.
+Dialogue: 0,0:09:05.30,0:09:08.72,Default,,0,0,0,,{\i1}Sad Boy {\i0}hasn't been shown\Nsince The Crimson Paw stole it
+Dialogue: 0,0:09:08.80,0:09:11.30,Default,,0,0,0,,and then returned it,\Njust to prove that he could.
+Dialogue: 0,0:09:11.39,0:09:13.06,Default,,0,0,0,,Which is just so cool.
+Dialogue: 0,0:09:13.64,0:09:15.48,Default,,0,0,0,,And that means that if we steal it,
+Dialogue: 0,0:09:15.56,0:09:19.15,Default,,0,0,0,,we'll be launched into the same league\Nas The Crimson Paw.
+Dialogue: 0,0:09:19.23,0:09:22.86,Default,,0,0,0,,Oh! Oh! Please say I have to go\Ndeep undercover as {\i1}Sad Boy.{\i0}
+Dialogue: 0,0:09:22.94,0:09:24.32,Default,,0,0,0,,Here we go.
+Dialogue: 0,0:09:24.40,0:09:26.24,Default,,0,0,0,,I like the enthusiasm, but no.
+Dialogue: 0,0:09:26.32,0:09:27.86,Default,,0,0,0,,Probably for the best.
+Dialogue: 0,0:09:27.95,0:09:31.58,Default,,0,0,0,,Emoting that much sadness might cause\Npermanent frown lines.
+Dialogue: 0,0:09:31.66,0:09:36.62,Default,,0,0,0,,Yeah, if we actually pull this off,\Nwe don't have to, like, hang it up, do we?
+Dialogue: 0,0:09:36.71,0:09:38.17,Default,,0,0,0,,This place is depressing enough.
+Dialogue: 0,0:09:38.25,0:09:41.13,Default,,0,0,0,,Forget about the painting.\NI mean, don't. We have to steal it.
+Dialogue: 0,0:09:41.21,0:09:42.96,Default,,0,0,0,,But it's not about {\i1}Sad Boy.{\i0}
+Dialogue: 0,0:09:43.05,0:09:45.14,Default,,0,0,0,,It's about proving that The Bad Boys…
+Dialogue: 0,0:09:45.21,0:09:47.50,Default,,0,0,0,,I mean, The Bad Guys, are the best…
+Dialogue: 0,0:09:47.59,0:09:50.26,Default,,0,0,0,,I mean, the worst,\Nby stealing {\i1}Sad Guy… Boy.{\i0}
+Dialogue: 0,0:09:50.34,0:09:51.17,Default,,0,0,0,,You get it.
+Dialogue: 0,0:09:52.72,0:09:53.93,Default,,0,0,0,,Still sure about the name?
+Dialogue: 0,0:09:54.02,0:09:56.61,Default,,0,0,0,,One thousand percent. We're The Bad Guys.
+Dialogue: 0,0:09:56.68,0:09:59.02,Default,,0,0,0,,And soon, the whole world will know us.
+Dialogue: 0,0:09:59.10,0:10:01.35,Default,,0,0,0,,Come on! You want a piece of me?
+Dialogue: 0,0:10:01.44,0:10:03.61,Default,,0,0,0,,You mangoes don't know what's coming!
+Dialogue: 0,0:10:03.69,0:10:06.19,Default,,0,0,0,,Okay, that's not helpful.
+Dialogue: 0,0:10:08.82,0:10:10.95,Default,,0,0,0,,Piranha, buddy, what… Have you slept?
+Dialogue: 0,0:10:12.91,0:10:15.46,Default,,0,0,0,,Oh, thanks, man.\NI couldn't stop on my own.
+Dialogue: 0,0:10:15.54,0:10:17.63,Default,,0,0,0,,Anytime. We're a team.
+Dialogue: 0,0:10:17.71,0:10:21.67,Default,,0,0,0,,And we'll need to work as a team,\Nbecause stealing {\i1}Sad Boy {\i0}won't be easy.
+Dialogue: 0,0:10:21.75,0:10:24.25,Default,,0,0,0,,The museum has installed\Nextra security measures.
+Dialogue: 0,0:10:24.34,0:10:28.09,Default,,0,0,0,,Yes! Finally, a heist\Nwhere I can put my skills to the test.
+Dialogue: 0,0:10:28.17,0:10:32.59,Default,,0,0,0,,I really need this to work,\Nbecause my fallback career is boring.
+Dialogue: 0,0:10:34.26,0:10:35.76,Default,,0,0,0,,Not that I have one of those.
+Dialogue: 0,0:10:36.85,0:10:40.10,Default,,0,0,0,,Every criminal in town will want to\Nget their paws on the painting,
+Dialogue: 0,0:10:40.19,0:10:42.65,Default,,0,0,0,,which is why we're gonna steal it tonight,
+Dialogue: 0,0:10:42.73,0:10:45.90,Default,,0,0,0,,before the exhibit opens tomorrow.
+Dialogue: 0,0:10:45.98,0:10:49.15,Default,,0,0,0,,The painting is in the gallery\Non the top floor.
+Dialogue: 0,0:10:49.24,0:10:51.91,Default,,0,0,0,,{\i1}Step one is for Shark to impersonate{\i0}\N{\i1}a building inspector{\i0}
+Dialogue: 0,0:10:51.99,0:10:55.16,Default,,0,0,0,,{\i1}and get the guard to turn off{\i0}\N{\i1}the first layer of security.{\i0}
+Dialogue: 0,0:10:55.24,0:10:56.49,Default,,0,0,0,,Museum's closed, sir.
+Dialogue: 0,0:10:56.58,0:11:00.04,Default,,0,0,0,,No building is closed to me,\Nfor I'm an official building inspector.
+Dialogue: 0,0:11:00.12,0:11:03.08,Default,,0,0,0,,My official documents.\NI didn't print them out from the Internet.
+Dialogue: 0,0:11:03.17,0:11:07.42,Default,,0,0,0,,With the big exhibit opening tomorrow,\Nwe cannot take any chances.
+Dialogue: 0,0:11:07.51,0:11:08.34,Default,,0,0,0,,You see that?
+Dialogue: 0,0:11:08.42,0:11:11.92,Default,,0,0,0,,One crack in the foundation,\Nthis whole place could come down.
+Dialogue: 0,0:11:12.01,0:11:13.43,Default,,0,0,0,,Do you want that?
+Dialogue: 0,0:11:13.51,0:11:14.89,Default,,0,0,0,,Folks trapped inside,
+Dialogue: 0,0:11:14.97,0:11:18.27,Default,,0,0,0,,eating priceless artwork just to survive?
+Dialogue: 0,0:11:18.35,0:11:19.35,Default,,0,0,0,,Is that what you want?
+Dialogue: 0,0:11:19.43,0:11:20.85,Default,,0,0,0,,{\i1}Oh, no.{\i0}
+Dialogue: 0,0:11:20.94,0:11:22.69,Default,,0,0,0,,No. No, no, no, no.
+Dialogue: 0,0:11:22.77,0:11:24.52,Default,,0,0,0,,Love so much about that.
+Dialogue: 0,0:11:24.61,0:11:28.70,Default,,0,0,0,,Uh, but maybe we went a little too far\Nwith the improvisation there, buddy.
+Dialogue: 0,0:11:28.78,0:11:31.16,Default,,0,0,0,,But I developed a whole backstory\Nfor my inspector.
+Dialogue: 0,0:11:31.24,0:11:34.54,Default,,0,0,0,,He's a broken man,\Nhardened by too many years on the job.
+Dialogue: 0,0:11:34.62,0:11:37.87,Default,,0,0,0,,You promised I'd be able to stretch\Nmy actorial fins with The Bad Guys.
+Dialogue: 0,0:11:37.95,0:11:39.08,Default,,0,0,0,,And you can.
+Dialogue: 0,0:11:39.16,0:11:43.87,Default,,0,0,0,,I just wonder i-if your inspector\Nkeeps all that buried inside.
+Dialogue: 0,0:11:43.96,0:11:45.75,Default,,0,0,0,,Deep, deep, deep inside,
+Dialogue: 0,0:11:45.84,0:11:48.63,Default,,0,0,0,,so that the guard doesn't get suspicious.
+Dialogue: 0,0:11:48.71,0:11:51.59,Default,,0,0,0,,Because you are a suspiciously good actor.
+Dialogue: 0,0:11:52.68,0:11:55.81,Default,,0,0,0,,I suppose I could rework the character.
+Dialogue: 0,0:11:55.89,0:11:56.98,Default,,0,0,0,,He's all business.
+Dialogue: 0,0:11:57.05,0:11:58.59,Default,,0,0,0,,Doesn't have time for chitchat
+Dialogue: 0,0:11:58.68,0:12:01.98,Default,,0,0,0,,because work is\Nthe only thing that can distract him
+Dialogue: 0,0:12:02.06,0:12:04.10,Default,,0,0,0,,from the ghosts of his past.
+Dialogue: 0,0:12:04.19,0:12:07.94,Default,,0,0,0,,Just let me hack into the security system.\NWe can skip whatever this is.
+Dialogue: 0,0:12:08.02,0:12:11.36,Default,,0,0,0,,The perimeter alarms can only be\Nturned off from inside the museum.
+Dialogue: 0,0:12:11.44,0:12:15.57,Default,,0,0,0,,{\i1}And once Shark gets the guard to do that,{\i0}\N{\i1}you handle step two,{\i0}
+Dialogue: 0,0:12:15.66,0:12:17.91,Default,,0,0,0,,{\i1}hacking the internal{\i0}\N{\i1}motion-detection lasers.{\i0}
+Dialogue: 0,0:12:27.00,0:12:28.63,Default,,0,0,0,,I made him smile.
+Dialogue: 0,0:12:30.05,0:12:31.76,Default,,0,0,0,,Webs?
+Dialogue: 0,0:12:31.84,0:12:34.89,Default,,0,0,0,,You are no fun.\NYou promised this will be fun.
+Dialogue: 0,0:12:34.97,0:12:37.22,Default,,0,0,0,,What's more fun than\Na perfectly executed plan?
+Dialogue: 0,0:12:38.39,0:12:41.23,Default,,0,0,0,,ArachnaTech Helpline.\NIt's a family nickname.
+Dialogue: 0,0:12:41.31,0:12:43.02,Default,,0,0,0,,Okay, you're clearly lying.
+Dialogue: 0,0:12:43.10,0:12:45.98,Default,,0,0,0,,What? No, I'm not. Oh, just a sec.
+Dialogue: 0,0:12:46.06,0:12:49.23,Default,,0,0,0,,We do appreciate your call, ma'am.\NHave you tried rebooting?
+Dialogue: 0,0:12:49.90,0:12:50.82,Default,,0,0,0,,My auntie.
+Dialogue: 0,0:12:50.90,0:12:53.90,Default,,0,0,0,,She needs a lot of computer help\Nand values good manners.
+Dialogue: 0,0:12:53.99,0:12:56.12,Default,,0,0,0,,Wait. What am I supposed to do\Nduring all this?
+Dialogue: 0,0:12:56.20,0:12:58.29,Default,,0,0,0,,I was getting to that.\NYou need to be patient.
+Dialogue: 0,0:12:58.37,0:13:01.04,Default,,0,0,0,,I don't have a lot of patience\Nfor patience.
+Dialogue: 0,0:13:01.12,0:13:02.50,Default,,0,0,0,,Well, I have great news then.
+Dialogue: 0,0:13:02.58,0:13:06.58,Default,,0,0,0,,You, my friend, are about to have\Nan opportunity to exercise that muscle,
+Dialogue: 0,0:13:06.67,0:13:11.09,Default,,0,0,0,,because your role involves\Nwaiting patiently.
+Dialogue: 0,0:13:11.17,0:13:16.01,Default,,0,0,0,,{\an8}{\i1}We signal, then you come get us.{\i0}\N{\i1}Do not crash the walls like the arcade.{\i0}
+Dialogue: 0,0:13:16.09,0:13:18.55,Default,,0,0,0,,Oh, man! Waiting is the hardest job.
+Dialogue: 0,0:13:18.64,0:13:22.14,Default,,0,0,0,,- You just sit. There's not much to it.\N- My brain goes to all sorts of places.
+Dialogue: 0,0:13:22.22,0:13:25.85,Default,,0,0,0,,Like, what if another gang tries to pull\Nthe same heist at the exact same time,
+Dialogue: 0,0:13:25.94,0:13:28.36,Default,,0,0,0,,and me and the other driver\Nget our signals crossed,
+Dialogue: 0,0:13:28.94,0:13:31.36,Default,,0,0,0,,and I end up\Npicking up the other gang by mistake?
+Dialogue: 0,0:13:31.86,0:13:33.99,Default,,0,0,0,,So, you come here often?
+Dialogue: 0,0:13:34.90,0:13:35.73,Default,,0,0,0,,No?
+Dialogue: 0,0:13:36.28,0:13:37.49,Default,,0,0,0,,I like your jacket.
+Dialogue: 0,0:13:39.57,0:13:42.37,Default,,0,0,0,,- Hoot! Hoot!\N- Don't encourage him, Shark.
+Dialogue: 0,0:13:42.45,0:13:44.79,Default,,0,0,0,,- Piranha, that's not gonna happen.\N- What if it does?
+Dialogue: 0,0:13:44.87,0:13:47.29,Default,,0,0,0,,That building inspector\Ndid bring up some good points.
+Dialogue: 0,0:13:47.37,0:13:49.91,Default,,0,0,0,,You mean,\Nthe imaginary character Shark invented?
+Dialogue: 0,0:13:50.00,0:13:51.71,Default,,0,0,0,,Pretty convincing, wasn't I?
+Dialogue: 0,0:13:51.79,0:13:53.92,Default,,0,0,0,,Yeah. What if the building\Nstarts to collapse?
+Dialogue: 0,0:13:59.59,0:14:02.80,Default,,0,0,0,,{\i1}Should I drive the car{\i0}\N{\i1}over the museum, and you all, like,{\i0}
+Dialogue: 0,0:14:02.89,0:14:04.06,Default,,0,0,0,,{\i1}jump up at the same time?{\i0}
+Dialogue: 0,0:14:06.56,0:14:09.77,Default,,0,0,0,,Bravo! What a thrilling tale.
+Dialogue: 0,0:14:09.85,0:14:11.81,Default,,0,0,0,,Piranha, no way that's gonna happen,
+Dialogue: 0,0:14:11.90,0:14:14.19,Default,,0,0,0,,mainly because,\Nwith how this run-through is going,
+Dialogue: 0,0:14:14.28,0:14:17.91,Default,,0,0,0,,I'm not confident\Nwe could coordinate a simultaneous jump.
+Dialogue: 0,0:14:17.99,0:14:20.49,Default,,0,0,0,,Also, our car can't fly.
+Dialogue: 0,0:14:20.57,0:14:22.32,Default,,0,0,0,,Well, maybe it should be able to.
+Dialogue: 0,0:14:22.41,0:14:25.20,Default,,0,0,0,,You promised me something\Nwhen I agreed to join The Bad Guys.
+Dialogue: 0,0:14:25.29,0:14:28.38,Default,,0,0,0,,I forgot what, but I feel like\Nit involved mayhem, not patience.
+Dialogue: 0,0:14:31.58,0:14:33.62,Default,,0,0,0,,One last job. You promised.
+Dialogue: 0,0:14:33.71,0:14:36.05,Default,,0,0,0,,Do I look like someone who keeps promises?
+Dialogue: 0,0:14:36.13,0:14:39.09,Default,,0,0,0,,Face facts, Wolfie.\NThis obviously isn't gonna work.
+Dialogue: 0,0:14:39.17,0:14:41.38,Default,,0,0,0,,Facts are only true\Nbecause people believe them.
+Dialogue: 0,0:14:41.47,0:14:44.02,Default,,0,0,0,,Come on. We can do this.
+Dialogue: 0,0:14:44.10,0:14:46.10,Default,,0,0,0,,For me. Please.
+Dialogue: 0,0:14:47.73,0:14:51.82,Default,,0,0,0,,Fine. Do it to beat The Inside Cats.
+Dialogue: 0,0:14:52.52,0:14:55.27,Default,,0,0,0,,It's gonna work. It has to work.
+Dialogue: 0,0:15:01.57,0:15:03.66,Default,,0,0,0,,Waiting patiently.
+Dialogue: 0,0:15:03.74,0:15:06.33,Default,,0,0,0,,Patiently waiting. Nothing to worry about.
+Dialogue: 0,0:15:07.87,0:15:08.79,Default,,0,0,0,,Uh-oh!
+Dialogue: 0,0:15:09.54,0:15:12.54,Default,,0,0,0,,Maybe just distracting your brain\Nis the way to go.
+Dialogue: 0,0:15:13.04,0:15:14.29,Default,,0,0,0,,Ooh!
+Dialogue: 0,0:15:19.38,0:15:20.72,Default,,0,0,0,,Museum's closed, sir.
+Dialogue: 0,0:15:22.64,0:15:26.52,Default,,0,0,0,,Building inspector. I need full access\Nto the building for inspecting.
+Dialogue: 0,0:15:26.60,0:15:28.06,Default,,0,0,0,,Disable the perimeter alarms.
+Dialogue: 0,0:15:28.14,0:15:30.56,Default,,0,0,0,,I have a clipboard,\Nso you know I'm all business.
+Dialogue: 0,0:15:31.56,0:15:34.31,Default,,0,0,0,,Oh. Uh, of course, sir.
+Dialogue: 0,0:15:34.40,0:15:36.57,Default,,0,0,0,,We're in. It actually worked.
+Dialogue: 0,0:15:36.65,0:15:39.78,Default,,0,0,0,,Maybe you're onto something\Nabout this "less is more" business, Wolf.
+Dialogue: 0,0:15:39.86,0:15:41.03,Default,,0,0,0,,Or it was the clipboard.
+Dialogue: 0,0:15:41.11,0:15:42.61,Default,,0,0,0,,{\i1}I should do more prop work.{\i0}
+Dialogue: 0,0:15:43.49,0:15:44.41,Default,,0,0,0,,Copy that.
+Dialogue: 0,0:15:45.37,0:15:47.08,Default,,0,0,0,,Second layer of alarms disabled.
+Dialogue: 0,0:15:47.58,0:15:49.08,Default,,0,0,0,,That's our cue.
+Dialogue: 0,0:15:49.16,0:15:50.75,Default,,0,0,0,,This plan is too complicated.
+Dialogue: 0,0:15:50.83,0:15:52.87,Default,,0,0,0,,Smash and grab\Nhas always worked fine for me.
+Dialogue: 0,0:15:53.46,0:15:55.42,Default,,0,0,0,,You've been to jail,\Nlike, a hundred times.
+Dialogue: 0,0:15:55.50,0:15:57.63,Default,,0,0,0,,And I've always smashed\Nand grabbed my way out.
+Dialogue: 0,0:15:57.71,0:15:59.13,Default,,0,0,0,,No smashing, no grabbing.
+Dialogue: 0,0:15:59.80,0:16:03.64,Default,,0,0,0,,We're here to steal {\i1}Sad Boy,{\i0}\Nnothing else. Stick to the plan.
+Dialogue: 0,0:16:03.72,0:16:04.97,Default,,0,0,0,,Wolfie, come on.
+Dialogue: 0,0:16:05.05,0:16:08.30,Default,,0,0,0,,I may not always agree with your plans,\Nbut I always stick to 'em.
+Dialogue: 0,0:16:08.39,0:16:12.23,Default,,0,0,0,,Oh, yeah? So you didn't steal anything\Nbesides the game at the arcade?
+Dialogue: 0,0:16:15.31,0:16:16.81,Default,,0,0,0,,I don't know how that got there.
+Dialogue: 0,0:16:17.65,0:16:21.65,Default,,0,0,0,,What? I'm a thief.\NIf I don't steal things, who even am I?
+Dialogue: 0,0:16:21.74,0:16:24.16,Default,,0,0,0,,Besides, you promised, and I quote,
+Dialogue: 0,0:16:24.24,0:16:27.74,Default,,0,0,0,,"unfettered stealing"\Nwhen I agreed to join this outfit.
+Dialogue: 0,0:16:27.83,0:16:30.46,Default,,0,0,0,,And you're a great thief.
+Dialogue: 0,0:16:30.54,0:16:33.04,Default,,0,0,0,,But if we're gonna get\NThe Bad Guys' name out there,
+Dialogue: 0,0:16:33.12,0:16:35.33,Default,,0,0,0,,then we need to pull this off,\Nand to do that,
+Dialogue: 0,0:16:35.42,0:16:37.42,Default,,0,0,0,,we have to stick to the plan.
+Dialogue: 0,0:16:39.21,0:16:41.09,Default,,0,0,0,,The pedestals are weight sensor-equipped.
+Dialogue: 0,0:16:41.17,0:16:44.09,Default,,0,0,0,,If anything is removed,\Nthe alarm goes to the security company.
+Dialogue: 0,0:16:44.17,0:16:45.17,Default,,0,0,0,,Game over.
+Dialogue: 0,0:16:45.26,0:16:46.89,Default,,0,0,0,,{\i1}Aw, why?{\i0}
+Dialogue: 0,0:16:46.97,0:16:49.39,Default,,0,0,0,,Not you. Also,\Ndid you not hear anything I just said?
+Dialogue: 0,0:16:49.47,0:16:50.89,Default,,0,0,0,,I am who I am.
+Dialogue: 0,0:16:50.97,0:16:52.18,Default,,0,0,0,,Focus on the job.
+Dialogue: 0,0:17:00.65,0:17:02.61,Default,,0,0,0,,Sure is different seeing it in person.
+Dialogue: 0,0:17:08.16,0:17:10.87,Default,,0,0,0,,The artist really captured h-his sadness.
+Dialogue: 0,0:17:10.95,0:17:13.08,Default,,0,0,0,,I don't know what you're talking about.
+Dialogue: 0,0:17:14.16,0:17:16.41,Default,,0,0,0,,I'm not sad… at all.
+Dialogue: 0,0:17:18.50,0:17:20.00,Default,,0,0,0,,Unrelated…
+Dialogue: 0,0:17:20.09,0:17:21.76,Default,,0,0,0,,…why is my face wet?
+Dialogue: 0,0:17:27.05,0:17:29.43,Default,,0,0,0,,It's too much.\NWe gotta stop looking. Don't look.
+Dialogue: 0,0:17:29.51,0:17:30.60,Default,,0,0,0,,I can't.
+Dialogue: 0,0:17:30.68,0:17:31.77,Default,,0,0,0,,Fight it. Fight it!
+Dialogue: 0,0:17:33.14,0:17:36.39,Default,,0,0,0,,Let's steal this horrible painting\Nand get out of here.
+Dialogue: 0,0:17:38.19,0:17:39.15,Default,,0,0,0,,Oh.
+Dialogue: 0,0:17:41.27,0:17:42.27,Default,,0,0,0,,Wait.
+Dialogue: 0,0:17:42.36,0:17:46.53,Default,,0,0,0,,First, we need folks to know that\NThe Bad Guys are the ones who took it.
+Dialogue: 0,0:17:46.61,0:17:50.74,Default,,0,0,0,,We should sign our work like artists do.\NThen everyone will know our name.
+Dialogue: 0,0:17:50.82,0:17:54.28,Default,,0,0,0,,Ah, I wish I had some spray paint,\Nor a customized stamp.
+Dialogue: 0,0:17:54.37,0:17:55.66,Default,,0,0,0,,Would this work?
+Dialogue: 0,0:17:57.58,0:17:59.96,Default,,0,0,0,,Yeah. Actually, that's perfect.
+Dialogue: 0,0:18:00.63,0:18:01.67,Default,,0,0,0,,Give me a boost.
+Dialogue: 0,0:18:09.47,0:18:10.47,Default,,0,0,0,,Oh!
+Dialogue: 0,0:18:11.30,0:18:12.68,Default,,0,0,0,,Ooh…
+Dialogue: 0,0:18:12.76,0:18:13.68,Default,,0,0,0,,Oh, no.
+Dialogue: 0,0:18:20.02,0:18:23.48,Default,,0,0,0,,Come on. You're gonna be sadder than him\Nif we get caught. Let's go!
+Dialogue: 0,0:18:27.53,0:18:29.78,Default,,0,0,0,,What's going on? What do I do?
+Dialogue: 0,0:18:29.86,0:18:32.70,Default,,0,0,0,,{\i1}This is your moment, Shark. Improvise.{\i0}
+Dialogue: 0,0:18:37.37,0:18:39.71,Default,,0,0,0,,These alarms are the least of our worries.
+Dialogue: 0,0:18:39.79,0:18:42.79,Default,,0,0,0,,This whole place is structurally unsound,
+Dialogue: 0,0:18:42.88,0:18:44.38,Default,,0,0,0,,like my personal life,
+Dialogue: 0,0:18:44.46,0:18:47.21,Default,,0,0,0,,because I'm married to the job!
+Dialogue: 0,0:18:50.05,0:18:53.14,Default,,0,0,0,,Webs, tell me you can do something\Nabout this. Hello?
+Dialogue: 0,0:18:53.22,0:18:55.97,Default,,0,0,0,,I'm sorry to hear\Nyour phone isn't working, sir.
+Dialogue: 0,0:18:56.06,0:18:59.86,Default,,0,0,0,,May I just ask,\Nhow is it you're talking to me {\i1}now?{\i0}
+Dialogue: 0,0:18:59.94,0:19:02.03,Default,,0,0,0,,- Webs, help.\N- Hold, please.
+Dialogue: 0,0:19:02.10,0:19:05.69,Default,,0,0,0,,- Wait. Me? I can't hold.\N- The grates were automatically activated.
+Dialogue: 0,0:19:05.77,0:19:07.48,Default,,0,0,0,,I can't control them.
+Dialogue: 0,0:19:07.57,0:19:09.95,Default,,0,0,0,,- That's awesome.\N- {\i1}It's really not.{\i0}
+Dialogue: 0,0:19:10.45,0:19:14.54,Default,,0,0,0,,{\an8}- I slowed the guard as long as I could.\N- Hang on, Wolf. I can buy you some time.
+Dialogue: 0,0:19:29.72,0:19:32.68,Default,,0,0,0,,I guess you were right. I dream too big.
+Dialogue: 0,0:19:33.26,0:19:35.14,Default,,0,0,0,,I should have let you go before.
+Dialogue: 0,0:19:35.22,0:19:38.22,Default,,0,0,0,,Go now, before it's too late.
+Dialogue: 0,0:19:40.27,0:19:42.23,Default,,0,0,0,,- No need to tell me twice.\N- Wait, really?
+Dialogue: 0,0:19:42.31,0:19:44.73,Default,,0,0,0,,I thought… I mean, yeah, good.
+Dialogue: 0,0:19:44.81,0:19:48.06,Default,,0,0,0,,I'll just talk to myself,\Nbecause you're already gone.
+Dialogue: 0,0:20:00.12,0:20:01.54,Default,,0,0,0,,Oh…
+Dialogue: 0,0:20:05.33,0:20:09.50,Default,,0,0,0,,Hey, guys. I'm, uh… Don't worry about me.
+Dialogue: 0,0:20:09.59,0:20:12.80,Default,,0,0,0,,I'm the Big Bad Wolf, remember?\NI can take care of myself.
+Dialogue: 0,0:20:16.30,0:20:18.05,Default,,0,0,0,,Get out of here.
+Dialogue: 0,0:20:21.10,0:20:23.27,Default,,0,0,0,,Are you thinking what I'm thinking?
+Dialogue: 0,0:20:23.35,0:20:24.31,Default,,0,0,0,,- No.\N- Probably not.
+Dialogue: 0,0:20:24.39,0:20:25.89,Default,,0,0,0,,Buckle up.
+Dialogue: 0,0:20:25.98,0:20:28.40,Default,,0,0,0,,I'm about to make our ride fly.
+Dialogue: 0,0:20:34.95,0:20:36.28,Default,,0,0,0,,What is he do--
+Dialogue: 0,0:20:38.91,0:20:39.99,Default,,0,0,0,,This is gonna work.
+Dialogue: 0,0:21:01.47,0:21:04.14,Default,,0,0,0,,{\an8}{\i1}Tiffany Fluffit{\i0}\N{\i1}reporting live from the art museum,{\i0}
+Dialogue: 0,0:21:04.23,0:21:07.19,Default,,0,0,0,,{\an8}{\i1}where a new criminal group{\i0}\N{\i1}brazenly broke in.{\i0}
+Dialogue: 0,0:21:07.27,0:21:09.94,Default,,0,0,0,,{\an8}{\i1}Their name? The Bad Guys.{\i0}
+Dialogue: 0,0:21:10.02,0:21:12.86,Default,,0,0,0,,- She said our name.\N- Tiffany Fluffit knows who we are!
+Dialogue: 0,0:21:12.94,0:21:15.94,Default,,0,0,0,,We're on TV. Which means we're famous!
+Dialogue: 0,0:21:16.03,0:21:17.78,Default,,0,0,0,,ArachnaTe--
+Dialogue: 0,0:21:17.86,0:21:19.74,Default,,0,0,0,,You know what? I quit.
+Dialogue: 0,0:21:19.83,0:21:22.58,Default,,0,0,0,,{\i1}Despite getting past the museum's{\i0}\N{\i1}heightened security,{\i0}
+Dialogue: 0,0:21:22.66,0:21:26.00,Default,,0,0,0,,{\i1}the mysterious Bad Guys{\i0}\N{\i1}didn't steal the famous {\i0}Sad Boy.
+Dialogue: 0,0:21:26.08,0:21:28.21,Default,,0,0,0,,{\i1}Were they just trying to prove{\i0}\N{\i1}that they could?{\i0}
+Dialogue: 0,0:21:28.29,0:21:30.96,Default,,0,0,0,,{\i1}Or are they a performance art group?{\i0}
+Dialogue: 0,0:21:31.55,0:21:34.55,Default,,0,0,0,,We don't need… I-I think we got it.
+Dialogue: 0,0:21:34.63,0:21:38.55,Default,,0,0,0,,I-I apologized for the whole not getting\Nthe painting thing already, right?
+Dialogue: 0,0:21:38.64,0:21:40.81,Default,,0,0,0,,- You did not.\N- That is not what happened at all.
+Dialogue: 0,0:21:42.72,0:21:44.60,Default,,0,0,0,,Oh. Okay.
+Dialogue: 0,0:21:44.68,0:21:46.43,Default,,0,0,0,,I'm going to apologize now.
+Dialogue: 0,0:21:47.14,0:21:48.31,Default,,0,0,0,,Here goes.
+Dialogue: 0,0:21:48.40,0:21:52.11,Default,,0,0,0,,I'm sorry for going off-plan after giving\Neveryone a hard time about doing that.
+Dialogue: 0,0:21:52.65,0:21:53.82,Default,,0,0,0,,- I'll take it.\N- It's cool.
+Dialogue: 0,0:21:53.90,0:21:57.15,Default,,0,0,0,,That's the nicest thing\Nanybody's ever said to me.
+Dialogue: 0,0:21:57.24,0:21:58.66,Default,,0,0,0,,Don't sweat it, Wolf.
+Dialogue: 0,0:21:58.74,0:22:02.29,Default,,0,0,0,,You're a Bad Guy,\Nand Bad Guys break the rules.
+Dialogue: 0,0:22:02.37,0:22:04.12,Default,,0,0,0,,So?
+Dialogue: 0,0:22:04.20,0:22:06.41,Default,,0,0,0,,You admit that it's a good name, right?
+Dialogue: 0,0:22:06.50,0:22:08.17,Default,,0,0,0,,I mean, I guess it's all right.
+Dialogue: 0,0:22:08.25,0:22:12.21,Default,,0,0,0,,But Snake and His Bad Guys…\NActually, that might be better.
+Dialogue: 0,0:22:12.29,0:22:15.63,Default,,0,0,0,,- Does that mean you'll stay?\N- Yeah. Okay.
+Dialogue: 0,0:22:15.71,0:22:18.17,Default,,0,0,0,,I mean, you know,\Nuntil something better comes along.
+Dialogue: 0,0:22:18.26,0:22:21.47,Default,,0,0,0,,Not possible,\Nbecause we're gonna be the best.
+Dialogue: 0,0:22:21.55,0:22:23.26,Default,,0,0,0,,Maybe we didn't get the score,
+Dialogue: 0,0:22:23.35,0:22:25.94,Default,,0,0,0,,but we did get\NThe Bad Guys name out there.
+Dialogue: 0,0:22:26.02,0:22:28.27,Default,,0,0,0,,Now we have to show everybody who we are.
+Dialogue: 0,0:22:28.35,0:22:29.98,Default,,0,0,0,,By stealing stuff?
+Dialogue: 0,0:22:30.06,0:22:32.23,Default,,0,0,0,,- All the stuff.\N- Will I get to improvise?
+Dialogue: 0,0:22:32.31,0:22:35.02,Default,,0,0,0,,I'm going to get to hack things\Nnobody's ever hacked before?
+Dialogue: 0,0:22:35.11,0:22:37.28,Default,,0,0,0,,- I need to do mayhem.\N- You promised fun.
+Dialogue: 0,0:22:37.36,0:22:39.03,Default,,0,0,0,,Will there be mayhem?
+Dialogue: 0,0:22:39.11,0:22:41.28,Default,,0,0,0,,Oh, yeah. It's a promise.
